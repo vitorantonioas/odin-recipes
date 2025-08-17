@@ -1,0 +1,1 @@
+This project is from the Odin Project. I'm going to train my  HTML skills by building a simple recipe website.
